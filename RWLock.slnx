@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="RWLock/RWLock.vcxproj" Id="912ca14e-c906-42d4-a02f-8d2c7f88d733" />
+</Solution>
